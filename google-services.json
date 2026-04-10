@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223562592681",
+    "project_id": "ticket-movie-app-f114e",
+    "storage_bucket": "ticket-movie-app-f114e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223562592681:android:ea609176eeb636cf7a94b8",
+        "android_client_info": {
+          "package_name": "com.example.ticket_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwd-4P_-83iJGpV_4i2LOUtlxvx6_DNaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
